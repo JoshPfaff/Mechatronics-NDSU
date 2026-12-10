@@ -1,0 +1,7 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"C1 - 200nF, C2 - 10nF";"CP_Radial_Tantal_D4.5mm_P2.50mm";2;"C_Polarized_US";;;
+2;"D1 - 1N4448, D2 - 1N4448";"D_DO-35_SOD27_P7.62mm_Horizontal";2;"1N4448";;;
+3;"J1, J2";"TE_826576-2_1x02_P3.96mm_Vertical";2;"Screw_Terminal_01x02";;;
+4;"POT - 10K, POT - 10K";"Potentiometer_Bourns_3266Y_Vertical";2;"R_Potentiometer_US";;;
+5;"R1 - 500 Ohm, R2 - 500 Ohm";"R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal";2;"R_US";;;
+6;"U1";"DIP-8_W7.62mm";1;"LMC555xN";;;
